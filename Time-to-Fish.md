@@ -64,3 +64,5 @@ Link: https://www.figma.com/file/ov8zIQAlB2TQKn2SSFATsA/Prot%C3%B3tipo-TimeToFis
 | Ações do Ator | Ações do Sistema| 
 | 3. Usuário possui uma conta, mas esqueceu a senha para login no aplicativo  | 3.1. O sistema reconhece, exibe uma opção de recuperar senha por e-mail cadastrado |
 | 3.2. Usuário deve confirmar nova senha pelo e-mail | 3.3. Sistema atualiza o banco de dados e permite acesso novamente ao usuário e retorna ao passo 4
+
+## Diagrama de Pacotes
