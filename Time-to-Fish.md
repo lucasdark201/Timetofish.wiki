@@ -30,9 +30,9 @@ Link: https://www.figma.com/file/ov8zIQAlB2TQKn2SSFATsA/Prot%C3%B3tipo-TimeToFis
 | identificador | UC01 | 
 | Nome          | Criar conta no aplicativo |
 | Atores        | Usuário |
-| Sumário       | O usuário deve cadastrar no aplicativo e inserir ou ativar a localização | 
+| Sumário       | O usuário deve cadastrar no aplicativo  | 
 | Pré-condição  | O usuário deve baixar o aplicativo | 
-| Pós-condição  | O usuário terá acesso aos alertas de riscos, assim como alertas personalizados. | 
+| Pós-condição  | O usuário terá acesso aos avisos, assim como informações. | 
 
 
 ### Fluxo Principal
@@ -43,16 +43,16 @@ Link: https://www.figma.com/file/ov8zIQAlB2TQKn2SSFATsA/Prot%C3%B3tipo-TimeToFis
 | 1. O usuário baixa o aplicativo  | 2. O aplicativo exibe opção de criar conta e/ou fazer login |
 | 3. O usuário escolhe uma das opções  | 4. O sistema executa as opções e permite o acesso do usuário |
 |  | 5. O sistema pergunta a localização do usuário | 
-| 6. Usuário confirma | 7. O aplicativo armazena os dados, e exibe os alertas da região informada | 
+| 6. Usuário confirma | 7. O aplicativo armazena os dados, e exibe o menu inicial | 
 
 
 
-### Fluxo Alternativo : Usuário não permite sua localização.
+### Fluxo Alternativo : Usuário não escolhe uma cidade.
 
 | | |
 | :-------- | :------- |
 | Ações do Ator | Ações do Sistema| 
-| 6. Usuário não permite a localização  | 7. O sistema reconhece, porém irá exibir alertas de uma região mais ampla |
+| 6. Usuário não permite a localização  | 7. O sistema ficará no menu, sendo mostradas apenas informações gerais |
 
 
 ### Fluxo Alternativo : Usuário esqueceu as credenciais de login.
