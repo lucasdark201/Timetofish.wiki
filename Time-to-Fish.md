@@ -14,5 +14,5 @@ Welcome to the Timetofish wiki!
 | 2          | O sistema deverá exibir temperaturas, velocidade do vento, probabilidade de chuva e gráficos da região solicitada. | RNF | Requisito não dependente | Médio | Alta | Baixo |
 | 3          | O usuário poderá salvar uma região escolhida. | RNF | Requisito dependente de 1. | Baixo | Alta | Baixo |
 | 4          | O sistema deverá notificar caso tenha alguma alteração na região. | RNF | Requisito dependente de 3. | Baixo | Alta | Baixo |
-| 5          | O usuário poderá pesquisar informações sobre pesca. | RF | Requisito dependente de 1. | Médio | Média | Baixo |
-| 6          | O usuário poderá customizar o alerta de perigo de chuva. | RF | Requisito dependente de 4. | Baixo | Baixa | Baixo |
+| 5          | O usuário poderá pesquisar informações sobre pesca. | RF | Requisito não dependente | Médio | Média | Baixo |
+| 6          | O usuário poderá customizar os alertas. | RF | Requisito dependente de 4. | Baixo | Baixa | Baixo |
