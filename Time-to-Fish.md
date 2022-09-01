@@ -22,3 +22,43 @@ Welcome to the Timetofish wiki!
 
 ## Protótipo
 Link: https://www.figma.com/file/ov8zIQAlB2TQKn2SSFATsA/Prot%C3%B3tipo-TimeToFish?node-id=0%3A1
+
+### Especificação de caso de uso
+
+| | |
+| :-------- | :------- |
+| identificador | UC01 | 
+| Nome          | Criar conta no aplicativo |
+| Atores        | Usuário |
+| Sumário       | O usuário deve cadastrar no aplicativo e inserir ou ativar a localização | 
+| Pré-condição  | O usuário deve baixar o aplicativo | 
+| Pós-condição  | O usuário terá acesso aos alertas de riscos, assim como alertas personalizados. | 
+
+
+### Fluxo Principal
+
+| | |
+| :-------- | :------- |
+| Ações do Ator | Ações do Sistema| 
+| 1. O usuário baixa o aplicativo  | 2. O aplicativo exibe opção de criar conta e/ou fazer login |
+| 3. O usuário escolhe uma das opções  | 4. O sistema executa as opções e permite o acesso do usuário |
+|  | 5. O sistema pergunta a localização do usuário | 
+| 6. Usuário confirma | 7. O aplicativo armazena os dados, e exibe os alertas da região informada | 
+
+
+
+### Fluxo Alternativo : Usuário não permite sua localização.
+
+| | |
+| :-------- | :------- |
+| Ações do Ator | Ações do Sistema| 
+| 6. Usuário não permite a localização  | 7. O sistema reconhece, porém irá exibir alertas de uma região mais ampla |
+
+
+### Fluxo Alternativo : Usuário esqueceu as credenciais de login.
+
+| | |
+| :-------- | :------- |
+| Ações do Ator | Ações do Sistema| 
+| 3. Usuário possui uma conta, mas esqueceu a senha para login no aplicativo  | 3.1. O sistema reconhece, exibe uma opção de recuperar senha por e-mail cadastrado |
+| 3.2. Usuário deve confirmar nova senha pelo e-mail | 3.3. Sistema atualiza o banco de dados e permite acesso novamente ao usuário e retorna ao passo 4
