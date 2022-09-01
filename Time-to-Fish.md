@@ -18,7 +18,7 @@ Welcome to the Timetofish wiki!
 | 6          | O usuário poderá customizar os alertas. | RF | Requisito dependente de 4. | Baixo | Baixa | Baixo |
 
 ### Diagrama de classes
-![classes](https://i.imgur.com/w1hDNBg.png)
+![Dominio](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/Diagrama%20de%20Classe%20de%20Domínio.png)
 
 ## Protótipo
 Link: https://www.figma.com/file/ov8zIQAlB2TQKn2SSFATsA/Prot%C3%B3tipo-TimeToFish?node-id=0%3A1
