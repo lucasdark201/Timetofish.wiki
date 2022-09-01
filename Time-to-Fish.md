@@ -18,4 +18,4 @@ Welcome to the Timetofish wiki!
 | 6          | O usuário poderá customizar os alertas. | RF | Requisito dependente de 4. | Baixo | Baixa | Baixo |
 
 ### Diagrama de classes
-![classes](https://imgur.com/gallery/w1hDNBg)
+![classes](https://i.imgur.com/w1hDNBg.png)
