@@ -16,3 +16,6 @@ Welcome to the Timetofish wiki!
 | 4          | O sistema deverá notificar caso tenha alguma alteração na região. | RNF | Requisito dependente de 3. | Baixo | Alta | Baixo |
 | 5          | O usuário poderá pesquisar informações sobre pesca. | RF | Requisito não dependente | Médio | Média | Baixo |
 | 6          | O usuário poderá customizar os alertas. | RF | Requisito dependente de 4. | Baixo | Baixa | Baixo |
+
+### Diagrama de classes
+![classes](https://imgur.com/gallery/w1hDNBg)
