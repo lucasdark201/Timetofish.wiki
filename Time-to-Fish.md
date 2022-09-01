@@ -19,3 +19,6 @@ Welcome to the Timetofish wiki!
 
 ### Diagrama de classes
 ![classes](https://i.imgur.com/w1hDNBg.png)
+
+## Protótipo
+Link: https://www.figma.com/file/ov8zIQAlB2TQKn2SSFATsA/Prot%C3%B3tipo-TimeToFish?node-id=0%3A1
