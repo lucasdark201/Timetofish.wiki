@@ -18,7 +18,7 @@ Welcome to the Timetofish wiki!
 | 6          | O usuário poderá customizar os alertas. | RF | Requisito dependente de 4. | Baixo | Baixa | Baixo |
 
 ### Diagrama de classes
-![Dominio](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/Diagrama%20de%20Classe%20de%20Domínio.png)
+![classes](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/unknown.png)
 ### Diagrama de Sequencia
 ![seq](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/Diagrama%20em%20branco%20-%20Página%201.png)
 
