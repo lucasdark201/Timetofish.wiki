@@ -21,6 +21,11 @@ Welcome to the Timetofish wiki!
 ![classes](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/unknown.png)
 ### Diagrama de Sequencia
 ![seq1](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/seq1.png)
+![seq2](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/seq2.png)
+### Diagrama casos de uso
+![uso](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/uso.png)
+### Diagrama de componentes
+![comp](https://github.com/lucasdark201/Timetofish/blob/main/wiki%20imagnes2/comp.png)
 
 ## Protótipo
 Link: https://www.figma.com/file/ov8zIQAlB2TQKn2SSFATsA/Prot%C3%B3tipo-TimeToFish?node-id=0%3A1
